@@ -1,0 +1,16 @@
+{
+  "name": "my-node-app",
+  "version": "0.1.0",
+  "description": "A Node.js app written in TypeScript",
+  "main": "dist/app.mjs",
+  "type": "module",
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "typescript": "^6.0.3",
+    "vite-plus": "^0.2.1"
+  },
+  "overrides": {
+    "vite": "npm:@voidzero-dev/vite-plus-core@latest"
+  }
+}
